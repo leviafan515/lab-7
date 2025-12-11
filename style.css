@@ -1,0 +1,17 @@
+.style{
+    width: 170px;
+    height: 40px;
+    border-radius: 15px;
+    border: none; /* прибираємо стандартну рамку */
+    margin-bottom: 10px; /* відступ знизу між елементами */ 
+}
+
+input {
+    background-color: lightblue;
+}
+button {
+    background-color: lightgreen;
+}
+
+
+
